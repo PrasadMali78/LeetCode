@@ -1,6 +1,6 @@
 class Solution:
-    def twoSum(self, nums: List[int], target: int) -> List[int]:
-        ans = [0,0]
+    def twoSum(self, nums: list[int], target: int) -> list[int]:
+        ans=[0,0]
         h = {}
         i = 0
         for x in nums:
@@ -9,6 +9,5 @@ class Solution:
                 ans[1]=i
             else:
                 h[x]=i
-            i = i+1
+            i+=1
         return ans
-
